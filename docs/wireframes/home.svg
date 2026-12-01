@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2260" viewBox="0 0 1440 2260" role="img" aria-labelledby="title desc">
+  <title id="title">Wireframe homepage Vessel Esport Arena</title>
+  <desc id="desc">Low-fidelity desktop wireframe showing shared navigation, hero, About, facilities, pricing, gallery, contact preview, and footer.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f1f3f5; }
+      .panel { fill: #fff; stroke: #8993a2; stroke-width: 2; }
+      .media { fill: #e1e5ea; stroke: #8993a2; stroke-width: 2; stroke-dasharray: 8 7; }
+      .line { stroke: #8a94a3; stroke-width: 3; }
+      .dash { stroke: #a7afba; stroke-width: 2; stroke-dasharray: 7 6; }
+      .label { font: 700 20px Inter, Arial, sans-serif; fill: #253044; }
+      .small { font: 500 15px Inter, Arial, sans-serif; fill: #4b5668; }
+      .tiny { font: 500 13px Inter, Arial, sans-serif; fill: #647084; }
+      .tag { font: 700 13px Inter, Arial, sans-serif; fill: #fff; }
+      .accent { fill: #d7dce3; stroke: #8993a2; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="2260"/>
+
+  <rect class="panel" x="48" y="30" width="1344" height="86" rx="8"/>
+  <rect class="accent" x="74" y="52" width="48" height="42" rx="5"/>
+  <text class="tiny" x="83" y="78">LOGO</text>
+  <text class="label" x="138" y="79">VESSEL ESPORT ARENA</text>
+  <text class="small" x="634" y="80">Home</text>
+  <text class="small" x="715" y="80">About Us</text>
+  <text class="small" x="814" y="80">Facilities</text>
+  <text class="small" x="913" y="80">Pricing</text>
+  <text class="small" x="994" y="80">Gallery</text>
+  <rect class="accent" x="1081" y="51" width="130" height="44" rx="5"/>
+  <text class="small" x="1105" y="79">Contact</text>
+  <text class="tiny" x="1240" y="78">GLOBAL NAVIGATION</text>
+
+  <rect class="panel" x="48" y="142" width="1344" height="490" rx="8"/>
+  <rect class="media" x="730" y="176" width="620" height="420" rx="6"/>
+  <text class="label" x="935" y="384">HERO VISUAL</text>
+  <text class="tiny" x="925" y="412">Approved image / artwork — TBD</text>
+  <text class="small" x="92" y="222">EYEBROW / BRAND CONTEXT — TBD</text>
+  <line class="dash" x1="92" y1="246" x2="568" y2="246"/>
+  <text class="label" x="92" y="302">PRIMARY BRAND</text>
+  <text class="label" x="92" y="334">STATEMENT — TBD</text>
+  <line class="dash" x1="92" y1="365" x2="640" y2="365"/>
+  <line class="dash" x1="92" y1="388" x2="592" y2="388"/>
+  <text class="tiny" x="92" y="423">Short approved introduction (TBD)</text>
+  <rect class="accent" x="92" y="460" width="190" height="54" rx="5"/>
+  <text class="small" x="112" y="493">Explore Facilities</text>
+  <rect class="panel" x="298" y="460" width="170" height="54" rx="5"/>
+  <text class="small" x="332" y="493">View Pricing</text>
+  <text class="tiny" x="92" y="566">HERO / CTA GROUP</text>
+
+  <text class="label" x="72" y="700">01 — ABOUT US PREVIEW</text>
+  <rect class="panel" x="48" y="720" width="1344" height="235" rx="8"/>
+  <rect class="media" x="80" y="750" width="360" height="175" rx="5"/>
+  <text class="small" x="179" y="846">Brand / story visual</text>
+  <text class="tiny" x="172" y="870">Asset TBD</text>
+  <text class="label" x="486" y="786">Short business introduction</text>
+  <line class="dash" x1="486" y1="812" x2="1298" y2="812"/>
+  <line class="dash" x1="486" y1="837" x2="1240" y2="837"/>
+  <text class="small" x="486" y="885">Read About Us → /about-us</text>
+
+  <text class="label" x="72" y="1024">02 — FACILITIES HIGHLIGHTS</text>
+  <text class="small" x="1070" y="1024">All facilities → /facilities</text>
+  <rect class="panel" x="48" y="1044" width="1344" height="320" rx="8"/>
+  <rect class="media" x="80" y="1080" width="390" height="180" rx="5"/>
+  <rect class="media" x="525" y="1080" width="390" height="180" rx="5"/>
+  <rect class="media" x="970" y="1080" width="390" height="180" rx="5"/>
+  <text class="small" x="222" y="1178">Facility image</text>
+  <text class="small" x="667" y="1178">Facility image</text>
+  <text class="small" x="1112" y="1178">Facility image</text>
+  <text class="tiny" x="198" y="1204">Verified item / TBD</text>
+  <text class="tiny" x="643" y="1204">Verified item / TBD</text>
+  <text class="tiny" x="1088" y="1204">Verified item / TBD</text>
+  <text class="small" x="108" y="1308">Name + brief description (TBD)</text>
+  <text class="small" x="553" y="1308">Name + brief description (TBD)</text>
+  <text class="small" x="998" y="1308">Name + brief description (TBD)</text>
+
+  <text class="label" x="72" y="1432">03 — PRICING PREVIEW</text>
+  <text class="small" x="1070" y="1432">Full pricing → /pricing</text>
+  <rect class="panel" x="48" y="1452" width="1344" height="250" rx="8"/>
+  <rect class="panel" x="82" y="1482" width="390" height="180" rx="5"/>
+  <rect class="panel" x="525" y="1482" width="390" height="180" rx="5"/>
+  <rect class="panel" x="968" y="1482" width="390" height="180" rx="5"/>
+  <text class="small" x="220" y="1526">Offer / plan name — TBD</text>
+  <text class="small" x="663" y="1526">Offer / plan name — TBD</text>
+  <text class="small" x="1106" y="1526">Offer / plan name — TBD</text>
+  <line class="dash" x1="120" y1="1550" x2="432" y2="1550"/>
+  <line class="dash" x1="563" y1="1550" x2="875" y2="1550"/>
+  <line class="dash" x1="1006" y1="1550" x2="1318" y2="1550"/>
+  <text class="tiny" x="185" y="1591">Verified price / unit — TBD</text>
+  <text class="tiny" x="628" y="1591">Verified price / unit — TBD</text>
+  <text class="tiny" x="1071" y="1591">Verified price / unit — TBD</text>
+  <text class="tiny" x="462" y="1680">Preview only; complete rates and terms belong to Pricing.</text>
+
+  <text class="label" x="72" y="1770">04 — GALLERY PREVIEW</text>
+  <text class="small" x="1070" y="1770">View Gallery → /gallery</text>
+  <rect class="panel" x="48" y="1790" width="1344" height="230" rx="8"/>
+  <rect class="media" x="80" y="1822" width="395" height="165" rx="5"/>
+  <rect class="media" x="522" y="1822" width="395" height="165" rx="5"/>
+  <rect class="media" x="964" y="1822" width="395" height="165" rx="5"/>
+  <text class="small" x="220" y="1910">Approved image</text>
+  <text class="small" x="662" y="1910">Approved image</text>
+  <text class="small" x="1104" y="1910">Approved image</text>
+
+  <rect class="panel" x="48" y="2046" width="1344" height="156" rx="8"/>
+  <text class="label" x="82" y="2092">CONTACT / VISIT PREVIEW</text>
+  <text class="small" x="82" y="2126">Official contact, location, and hours — only when verified (TBD)</text>
+  <rect class="accent" x="1110" y="2080" width="220" height="56" rx="5"/>
+  <text class="small" x="1175" y="2114">Contact Us</text>
+  <text class="tiny" x="82" y="2172">Footer: page links + verified concise contact details</text>
+</svg>

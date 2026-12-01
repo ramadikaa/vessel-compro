@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1900" viewBox="0 0 1440 1900" role="img" aria-labelledby="title desc">
+  <title id="title">Visual reference homepage Vessel Esport Arena</title>
+  <desc id="desc">High-fidelity visual direction reference for a dark esports homepage using Oxanium headings, Inter body, blue borders, restrained gold accents, and explicit TBD content placeholders.</desc>
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071638"/>
+      <stop offset="0.62" stop-color="#0b1830"/>
+      <stop offset="1" stop-color="#080A10"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1c3b"/>
+      <stop offset="1" stop-color="#080A10"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .bg { fill: #080A10; }
+      .head { font: 700 23px Oxanium, Arial, sans-serif; letter-spacing: 1.2px; fill: #F5F5F2; }
+      .display { font: 700 52px Oxanium, Arial, sans-serif; letter-spacing: 1px; fill: #F5F5F2; }
+      .section { font: 700 29px Oxanium, Arial, sans-serif; letter-spacing: .8px; fill: #F5F5F2; }
+      .body { font: 400 17px Inter, Arial, sans-serif; fill: #d7deeb; }
+      .muted { font: 400 14px Inter, Arial, sans-serif; fill: #a7b3c9; }
+      .tiny { font: 600 12px Inter, Arial, sans-serif; letter-spacing: 1px; fill: #a7b3c9; }
+      .gold { fill: #F2C522; }
+      .blue { fill: #1649B8; }
+      .outline { fill: #0a1427; stroke: #1649B8; stroke-width: 1.5; }
+      .line { stroke: #1649B8; stroke-width: 2; }
+      .subline { stroke: #68748A; stroke-width: 1; opacity: .65; }
+      .cardtitle { font: 700 19px Oxanium, Arial, sans-serif; fill: #F5F5F2; }
+      .button { font: 700 13px Inter, Arial, sans-serif; letter-spacing: .7px; fill: #080A10; }
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="1900"/>
+
+  <rect x="0" y="0" width="1440" height="96" fill="#080A10"/>
+  <line class="line" x1="0" y1="95" x2="1440" y2="95" opacity=".65"/>
+  <path d="M56 31 L74 23 L92 31 L92 65 L74 74 L56 65 Z" fill="none" stroke="#F2C522" stroke-width="2"/>
+  <path d="M65 39 L74 31 L83 39 L80 56 L74 62 L68 56 Z" fill="#1649B8" opacity=".8"/>
+  <text class="head" x="106" y="56">VESSEL ESPORT ARENA</text>
+  <text class="body" x="587" y="57">Home</text>
+  <text class="body" x="675" y="57">About Us</text>
+  <text class="body" x="782" y="57">Facilities</text>
+  <text class="body" x="886" y="57">Pricing</text>
+  <text class="body" x="973" y="57">Gallery</text>
+  <rect x="1075" y="27" width="140" height="44" rx="3" fill="none" stroke="#1649B8" stroke-width="1.5"/>
+  <text class="body" x="1115" y="55">Contact</text>
+  <rect x="1218" y="27" width="168" height="44" rx="3" fill="#F2C522"/>
+  <text class="button" x="1245" y="55">GET IN TOUCH</text>
+
+  <rect x="0" y="96" width="1440" height="550" fill="url(#hero)"/>
+  <path d="M0 530 L260 390 L510 646 L0 646 Z" fill="#1649B8" opacity=".08"/>
+  <path d="M1440 96 L1180 96 L1440 310 Z" fill="#F2C522" opacity=".06"/>
+  <line x1="64" y1="164" x2="1376" y2="164" stroke="#1649B8" stroke-width="1" opacity=".4"/>
+  <text class="tiny gold" x="80" y="226">COMPETITIVE GAMING IDENTITY · DETAILS TBD</text>
+  <text class="display" x="80" y="302">VESSEL ESPORT</text>
+  <text class="display" x="80" y="362">ARENA</text>
+  <rect x="80" y="389" width="74" height="4" fill="#F2C522"/>
+  <text class="body" x="80" y="432">Approved business introduction goes here.</text>
+  <text class="muted" x="80" y="460">Business description and service claims remain TBD until verified.</text>
+  <rect x="80" y="496" width="208" height="54" rx="3" fill="#F2C522" filter="url(#glow)"/>
+  <text class="button" x="105" y="529">EXPLORE FACILITIES</text>
+  <rect x="306" y="496" width="166" height="54" rx="3" fill="#071638" stroke="#1649B8" stroke-width="1.5"/>
+  <text class="body" x="346" y="529">VIEW PRICING</text>
+  <rect x="795" y="142" width="565" height="432" rx="4" fill="#0b1425" stroke="#1649B8" stroke-width="2"/>
+  <path d="M1077 180 L1232 257 L1295 398 L1210 522 L1042 536 L916 443 L920 288 Z" fill="#071638" stroke="#1649B8" stroke-width="2"/>
+  <path d="M1075 219 L1120 270 L1165 219 L1196 310 L1160 391 L1120 426 L1081 391 L1047 310 Z" fill="none" stroke="#F2C522" stroke-width="3"/>
+  <path d="M1046 306 L1005 275 M1195 306 L1236 275" stroke="#F2C522" stroke-width="3"/>
+  <text class="tiny" x="943" y="555">APPROVED HERO ART / MASCOT — TBD</text>
+  <text class="tiny" x="80" y="605">VISUAL DIRECTION ONLY · PLACEHOLDER CONTENT IS NOT FINAL COPY</text>
+
+  <rect x="0" y="646" width="1440" height="278" fill="#080A10"/>
+  <text class="tiny gold" x="80" y="705">WHO WE ARE</text>
+  <text class="section" x="80" y="749">A SHORT INTRODUCTION</text>
+  <text class="body" x="80" y="790">Use approved profile copy here; do not invent history, values,</text>
+  <text class="body" x="80" y="816">or operating claims. Complete story belongs on About Us.</text>
+  <text class="body" x="80" y="869">READ ABOUT US  →</text>
+  <rect x="795" y="684" width="565" height="192" rx="3" fill="url(#panel)" stroke="#1649B8" stroke-width="1.5"/>
+  <path d="M850 834 L949 724 L1031 834 Z M1002 834 L1112 704 L1233 834 Z M1190 834 L1271 750 L1332 834 Z" fill="#1649B8" opacity=".24"/>
+  <line x1="815" y1="849" x2="1340" y2="849" stroke="#F2C522" stroke-width="1" opacity=".7"/>
+  <text class="tiny" x="829" y="711">BRAND / STORY ARTWORK — TBD</text>
+
+  <rect x="0" y="924" width="1440" height="362" fill="#071638" opacity=".6"/>
+  <text class="tiny gold" x="80" y="981">EXPLORE THE ARENA</text>
+  <text class="section" x="80" y="1024">FACILITIES</text>
+  <text class="body" x="1120" y="1019">ALL FACILITIES  →</text>
+  <rect x="80" y="1050" width="395" height="194" rx="3" fill="#0a1427" stroke="#1649B8" stroke-width="1.5"/>
+  <rect x="522" y="1050" width="395" height="194" rx="3" fill="#0a1427" stroke="#1649B8" stroke-width="1.5"/>
+  <rect x="964" y="1050" width="395" height="194" rx="3" fill="#0a1427" stroke="#1649B8" stroke-width="1.5"/>
+  <path d="M80 1203 L230 1090 L375 1244 L80 1244 Z" fill="#1649B8" opacity=".19"/>
+  <path d="M522 1244 L655 1080 L835 1244 Z" fill="#1649B8" opacity=".2"/>
+  <path d="M964 1244 L1118 1090 L1359 1210 L1359 1244 Z" fill="#1649B8" opacity=".17"/>
+  <text class="tiny" x="105" y="1084">VERIFIED FACILITY IMAGE — TBD</text>
+  <text class="tiny" x="547" y="1084">VERIFIED FACILITY IMAGE — TBD</text>
+  <text class="tiny" x="989" y="1084">VERIFIED FACILITY IMAGE — TBD</text>
+
+  <rect x="0" y="1286" width="1440" height="302" fill="#080A10"/>
+  <text class="tiny gold" x="80" y="1342">CLEAR, VERIFIED INFORMATION</text>
+  <text class="section" x="80" y="1385">PRICING HIGHLIGHTS</text>
+  <text class="body" x="1120" y="1380">FULL PRICING  →</text>
+  <rect x="80" y="1412" width="395" height="136" rx="3" fill="url(#panel)" stroke="#1649B8" stroke-width="1.5"/>
+  <rect x="522" y="1412" width="395" height="136" rx="3" fill="url(#panel)" stroke="#1649B8" stroke-width="1.5"/>
+  <rect x="964" y="1412" width="395" height="136" rx="3" fill="url(#panel)" stroke="#1649B8" stroke-width="1.5"/>
+  <text class="cardtitle" x="106" y="1452">PACKAGE — TBD</text>
+  <text class="cardtitle" x="548" y="1452">PACKAGE — TBD</text>
+  <text class="cardtitle" x="990" y="1452">PACKAGE — TBD</text>
+  <text class="muted" x="106" y="1490">Verified rate / unit — TBD</text>
+  <text class="muted" x="548" y="1490">Verified rate / unit — TBD</text>
+  <text class="muted" x="990" y="1490">Verified rate / unit — TBD</text>
+  <text class="tiny" x="80" y="1570">Never publish unverified prices or implied packages.</text>
+
+  <rect x="0" y="1588" width="1440" height="238" fill="#071638" opacity=".55"/>
+  <text class="section" x="80" y="1647">IN THE ARENA</text>
+  <text class="body" x="1120" y="1642">VIEW GALLERY  →</text>
+  <rect x="80" y="1674" width="395" height="116" rx="3" fill="#0a1427" stroke="#1649B8" stroke-width="1.5"/>
+  <rect x="522" y="1674" width="395" height="116" rx="3" fill="#0a1427" stroke="#1649B8" stroke-width="1.5"/>
+  <rect x="964" y="1674" width="395" height="116" rx="3" fill="#0a1427" stroke="#1649B8" stroke-width="1.5"/>
+  <text class="tiny" x="188" y="1738">APPROVED MEDIA — TBD</text>
+  <text class="tiny" x="630" y="1738">APPROVED MEDIA — TBD</text>
+  <text class="tiny" x="1072" y="1738">APPROVED MEDIA — TBD</text>
+
+  <rect x="0" y="1826" width="1440" height="74" fill="#080A10"/>
+  <line x1="80" y1="1827" x2="1360" y2="1827" stroke="#1649B8" stroke-width="1"/>
+  <text class="head" x="80" y="1873">VESSEL ESPORT ARENA</text>
+  <text class="muted" x="470" y="1871">Verified contact / location summary — TBD</text>
+  <text class="body" x="1092" y="1871">CONTACT US  →</text>
+</svg>
