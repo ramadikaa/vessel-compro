@@ -75,10 +75,10 @@ defineProps({
 .hero-section {
   position: relative;
   display: flex;
-  min-height: min(46rem, calc(100svh - 5rem));
+  min-height: min(40rem, calc(100svh - 4.5rem));
   align-items: center;
   overflow: hidden;
-  padding-block: clamp(4rem, 8vw, 7.5rem);
+  padding-block: clamp(3.5rem, 6.5vw, 5.5rem);
   background:
     radial-gradient(ellipse at 75% 48%, rgb(22 73 184 / 19%), transparent 35rem),
     linear-gradient(112deg, var(--color-navy) 0%, var(--color-obsidian) 66%);
@@ -97,7 +97,7 @@ defineProps({
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(20rem, 0.9fr);
   align-items: center;
-  gap: clamp(3rem, 7vw, 7rem);
+  gap: clamp(2.5rem, 5vw, 5rem);
 }
 
 .hero-section__content {
@@ -126,7 +126,7 @@ defineProps({
 .hero-section__title {
   max-width: 10ch;
   color: var(--color-white);
-  font-size: clamp(3.5rem, 7.5vw, 7rem);
+  font-size: clamp(3rem, 6vw, 5.5rem);
   font-weight: 800;
   letter-spacing: -0.045em;
   line-height: 0.98;
@@ -152,7 +152,7 @@ defineProps({
 .hero-section__visual {
   position: relative;
   display: grid;
-  min-height: 28rem;
+  min-height: 24rem;
   place-items: center;
   padding: clamp(1rem, 3vw, 2.5rem);
   border: 1px solid var(--color-blue-border);
@@ -186,8 +186,8 @@ defineProps({
 }
 
 .hero-section__image {
-  width: min(100%, 32rem);
-  max-height: 33rem;
+  width: min(100%, 28rem);
+  max-height: 28rem;
   object-fit: contain;
 }
 
@@ -224,7 +224,7 @@ defineProps({
 }
 
 .hero-section__placeholder-note {
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.85rem;
 }
 
@@ -241,12 +241,12 @@ defineProps({
 @media (max-width: 52rem) {
   .hero-section {
     min-height: 0;
-    padding-block: 4rem;
+    padding-block: 3.5rem;
   }
 
   .hero-section__layout {
     grid-template-columns: minmax(0, 1fr);
-    gap: 2.75rem;
+    gap: 2.25rem;
   }
 
   .hero-section__content {
@@ -255,11 +255,11 @@ defineProps({
 
   .hero-section__title {
     max-width: 9ch;
-    font-size: clamp(3.25rem, 12vw, 5.5rem);
+    font-size: clamp(3rem, 11vw, 4.5rem);
   }
 
   .hero-section__visual {
-    min-height: clamp(17rem, 70vw, 26rem);
+    min-height: clamp(16rem, 62vw, 23rem);
   }
 
   .hero-section__visual-placeholder {
@@ -273,7 +273,7 @@ defineProps({
   }
 
   .hero-section__title {
-    font-size: clamp(2.75rem, 13vw, 4rem);
+    font-size: clamp(2.5rem, 12vw, 3.5rem);
   }
 
   .hero-section__actions {

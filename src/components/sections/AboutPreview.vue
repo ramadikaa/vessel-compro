@@ -72,7 +72,7 @@ defineProps({
 .about-preview {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(4rem, 8vw, 7rem);
+  padding-block: var(--section-padding-block);
   background:
     linear-gradient(90deg, transparent 49.9%, rgb(22 73 184 / 8%) 50%, transparent 50.1%),
     var(--color-obsidian);
@@ -82,7 +82,7 @@ defineProps({
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
-  gap: clamp(3rem, 8vw, 7.5rem);
+  gap: clamp(2.5rem, 6vw, 5rem);
 }
 
 .about-preview__content {
@@ -112,7 +112,7 @@ defineProps({
 
 .about-preview__title {
   max-width: 14ch;
-  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -122,7 +122,7 @@ defineProps({
 .about-preview__description {
   max-width: 34rem;
   margin-block: 1.25rem 1.75rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 1rem;
   line-height: 1.75;
 }
@@ -130,7 +130,7 @@ defineProps({
 .about-preview__visual {
   position: relative;
   display: grid;
-  min-height: 22rem;
+  min-height: 19rem;
   grid-column: 1;
   grid-row: 1;
   place-items: center;
@@ -167,7 +167,7 @@ defineProps({
 
 .about-preview__image {
   width: 100%;
-  max-height: 28rem;
+  max-height: 24rem;
   object-fit: cover;
 }
 
@@ -214,7 +214,7 @@ defineProps({
 
 @media (max-width: 52rem) {
   .about-preview {
-    padding-block: 4rem;
+    padding-block: 3.25rem;
   }
 
   .about-preview__layout {
@@ -232,7 +232,7 @@ defineProps({
   }
 
   .about-preview__visual {
-    min-height: clamp(16rem, 60vw, 23rem);
+    min-height: clamp(15rem, 54vw, 20rem);
     grid-row: 2;
   }
 

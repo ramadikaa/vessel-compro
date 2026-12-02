@@ -4,7 +4,7 @@
 
 Dokumen ini merekomendasikan struktur informasi untuk website company profile Vessel Esport Arena. Website memiliki enam halaman: **Home, About Us, Facilities, Pricing, Gallery,** dan **Contact**. Setiap halaman memiliki tujuan berbeda; konten faktual yang belum dikonfirmasi tetap berstatus **TBD**.
 
-Struktur URL di bawah merupakan rekomendasi, bukan rute yang sudah diimplementasikan.
+Enam halaman utama — Home (`/`), About Us (`/about-us`), Facilities (`/facilities`), Pricing (`/pricing`), Gallery (`/gallery`), dan Contact (`/contact`) — sudah memiliki route dan halaman.
 
 ## 2. Sitemap
 

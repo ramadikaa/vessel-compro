@@ -20,8 +20,8 @@ Prinsip utama:
 | Build/dev server | Vite `^8.4.0`, dengan script `dev`, `build`, dan `preview`. |
 | Bahasa | JavaScript ES modules (`"type": "module"`). |
 | Entry aplikasi | `src/main.js` memuat `src/style.css` dan memasang `src/App.vue`. |
-| UI saat ini | `App.vue` masih memuat starter component `HelloWorld.vue`. |
-| Dependensi runtime | Vue; Tailwind, Vue Router, icon library, dan motion library belum tercantum di `package.json`. |
+| UI saat ini | `App.vue` menyediakan layout global; keenam halaman utama dirender melalui `RouterView`. |
+| Dependensi runtime | Vue dan Vue Router; Tailwind, icon library, dan motion library belum digunakan. |
 | Aturan Copilot | `.github/copilot-instructions.md` belum tersedia. |
 
 Artinya, bagian “Target architecture” adalah rekomendasi yang belum seluruhnya diterapkan. Penambahan dependensi perlu dilakukan dan divalidasi sebagai task implementasi tersendiri.
@@ -34,7 +34,7 @@ Artinya, bagian “Target architecture” adalah rekomendasi yang belum seluruhn
 | Vite | Development server dan production build. | Sudah digunakan. |
 | JavaScript | Implementasi frontend dan modul data statis. | Sudah digunakan. |
 | Tailwind CSS | Utility-first styling; petakan token brand ke konfigurasi/theme Tailwind yang sesuai versi terpilih. | Belum dipasang; integrasi dan versi TBD. |
-| Vue Router | Navigasi enam halaman: Home, About Us, Facilities, Pricing, Gallery, Contact. | Belum dipasang; tambahkan saat implementasi routing. |
+| Vue Router | Navigasi halaman dan deep link. | Digunakan untuk keenam halaman utama. |
 | Lucide Vue (`lucide-vue-next`) | Ikon UI bila diperlukan; gunakan ikon secara konsisten dan beri label aksesibel bila informatif. | Belum dipasang; opsional sesuai kebutuhan UI. |
 | CSS transitions / Motion for Vue (`motion-v`) | Micro-interaction sederhana dengan CSS sebagai pilihan awal. Jika animasi kompleks memang dibutuhkan, evaluasi library Vue seperti Motion for Vue; bukan Framer Motion. | Belum dipasang; animasi dan kebutuhan library TBD. |
 | GitHub | Version control, riwayat perubahan, dan kolaborasi proyek. | Proses/repository remote TBD. |
@@ -109,7 +109,7 @@ Komponen dibuat saat ada pola UI nyata untuk digunakan ulang. Tidak semua item d
 
 ## 6. Routing
 
-Route yang direkomendasikan, selaras dengan [sitemap](./sitemap.md):
+Route yang direncanakan, selaras dengan [sitemap](./sitemap.md):
 
 | Halaman | Path |
 |---|---|
@@ -120,7 +120,7 @@ Route yang direkomendasikan, selaras dengan [sitemap](./sitemap.md):
 | Gallery | `/gallery` |
 | Contact | `/contact` |
 
-Mode history routing dan dukungan server untuk fallback ke `index.html` harus dikonfirmasi saat hosting dipilih. Jika konfigurasi hosting tidak mendukung fallback, pilih strategi route lain secara sengaja; jangan membiarkan deep-link gagal tanpa penanganan.
+Home (`/`), About Us (`/about-us`), Facilities (`/facilities`), Pricing (`/pricing`), Gallery (`/gallery`), dan Contact (`/contact`) sudah diimplementasikan. Route yang tidak dikenal kembali ke Home. Mode history routing dan dukungan server untuk fallback ke `index.html` harus dikonfirmasi saat hosting dipilih. Jika konfigurasi hosting tidak mendukung fallback, pilih strategi route lain secara sengaja; jangan membiarkan deep-link gagal tanpa penanganan.
 
 ## 7. Pengelolaan Data Statis
 

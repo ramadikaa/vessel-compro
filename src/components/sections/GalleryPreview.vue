@@ -70,7 +70,7 @@ defineProps({
 .gallery-preview {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(4rem, 8vw, 7rem);
+  padding-block: var(--section-padding-block);
   background:
     radial-gradient(ellipse at 18% 0%, rgb(22 73 184 / 13%), transparent 34rem),
     var(--color-navy);
@@ -119,7 +119,7 @@ defineProps({
 }
 
 .gallery-preview__title {
-  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -129,7 +129,7 @@ defineProps({
 .gallery-preview__description {
   max-width: 38rem;
   margin-top: 1rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   line-height: 1.7;
 }
 
@@ -149,7 +149,7 @@ defineProps({
 .gallery-card__figure {
   position: relative;
   display: grid;
-  min-height: 14rem;
+  min-height: 12rem;
   aspect-ratio: 4 / 3;
   align-content: end;
   margin: 0;
@@ -158,20 +158,25 @@ defineProps({
   background:
     radial-gradient(ellipse at center, rgb(22 73 184 / 16%), transparent 68%),
     var(--color-obsidian);
-  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  transition:
+    border-color var(--duration-fast) var(--ease-ui),
+    box-shadow var(--duration-fast) var(--ease-ui),
+    transform var(--duration-fast) var(--ease-ui);
 }
 
-.gallery-card__figure:hover {
-  transform: translateY(-3px);
-  border-color: var(--color-blue);
-  box-shadow: var(--shadow-blue);
+@media (hover: hover) and (pointer: fine) {
+  .gallery-card__figure:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-blue);
+    box-shadow: var(--shadow-blue);
+  }
 }
 
 .gallery-card__image,
 .gallery-card__image-pending {
   width: 100%;
   height: 100%;
-  min-height: 14rem;
+  min-height: 12rem;
   grid-area: 1 / 1;
 }
 
@@ -183,7 +188,7 @@ defineProps({
   display: grid;
   place-items: center;
   border: 1px dashed var(--color-blue);
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -194,7 +199,7 @@ defineProps({
   z-index: 1;
   grid-area: 1 / 1;
   align-self: end;
-  padding: 2.75rem 1rem 1rem;
+  padding: 2.25rem 1rem 1rem;
   background: linear-gradient(transparent, rgb(8 10 16 / 90%));
   color: var(--color-white);
   font-size: 0.9rem;
@@ -210,7 +215,7 @@ defineProps({
   padding: 2rem;
   border: 1px dashed var(--color-blue);
   background: rgb(8 10 16 / 38%);
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   text-align: center;
 }
 
@@ -223,7 +228,7 @@ defineProps({
 
 @media (max-width: 52rem) {
   .gallery-preview {
-    padding-block: 4rem;
+    padding-block: 3.25rem;
   }
 
   .gallery-preview__header {

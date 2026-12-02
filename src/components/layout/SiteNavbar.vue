@@ -1,5 +1,6 @@
 <script setup>
 import { onMounted, onUnmounted, ref } from 'vue'
+import { RouterLink } from 'vue-router'
 import vesselLogo from '../../assets/logo-vessel.webp'
 import { mainNavigation } from '../../data/navigation.js'
 
@@ -169,10 +170,10 @@ onUnmounted(() => {
     @focusout="scheduleHeaderHide"
   >
     <div class="container site-header__inner">
-      <a class="site-header__brand" href="/" aria-label="Vessel Esport Arena home" @click="closeMenu">
+      <RouterLink class="site-header__brand" to="/" aria-label="Vessel Esport Arena home" @click="closeMenu">
         <img class="site-header__brand-logo" :src="logoSrc" alt="" />
         <span>{{ brandName }}</span>
-      </a>
+      </RouterLink>
 
       <button
         class="site-header__menu-toggle"
@@ -197,15 +198,15 @@ onUnmounted(() => {
       >
         <ul class="site-nav__list">
           <li v-for="item in mainNavigation" :key="item.href">
-            <a
+            <RouterLink
               class="site-nav__link"
               :class="{ 'site-nav__link--contact': item.href === contactHref }"
-              :href="item.href"
+              :to="item.href"
               :aria-current="activeHref === item.href ? 'page' : undefined"
               @click="closeMenu"
             >
               {{ item.label }}
-            </a>
+            </RouterLink>
           </li>
         </ul>
       </nav>
@@ -230,7 +231,7 @@ onUnmounted(() => {
 }
 
 .site-header--auto-hide {
-  transition: transform 220ms ease;
+  transition: transform var(--duration-fast) var(--ease-ui);
 }
 
 .site-header--hidden {
@@ -239,7 +240,7 @@ onUnmounted(() => {
 
 .site-header__inner {
   display: flex;
-  min-height: 5rem;
+  min-height: 4.5rem;
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
@@ -249,10 +250,10 @@ onUnmounted(() => {
   display: inline-flex;
   min-width: 0;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.65rem;
   color: var(--color-white);
   font-family: var(--font-heading);
-  font-size: 1rem;
+  font-size: 0.88rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   line-height: 1.2;
@@ -261,8 +262,8 @@ onUnmounted(() => {
 }
 
 .site-header__brand-logo {
-  width: 3rem;
-  height: 3rem;
+  width: 2.5rem;
+  height: 2.5rem;
   flex: 0 0 auto;
   object-fit: contain;
 }
@@ -270,40 +271,59 @@ onUnmounted(() => {
 .site-nav__list {
   display: flex;
   align-items: center;
-  gap: clamp(0.75rem, 1.7vw, 1.75rem);
+  gap: clamp(0.5rem, 1.4vw, 1.4rem);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .site-nav__link {
+  position: relative;
   display: inline-flex;
   min-height: 2.75rem;
   align-items: center;
   color: var(--color-white);
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
-  transition: color 160ms ease, text-shadow 160ms ease;
+  transition: color var(--duration-fast) var(--ease-ui);
 }
 
-.site-nav__link:hover,
 .site-nav__link[aria-current='page'] {
   color: var(--color-gold);
-  text-shadow: 0 0 14px rgb(242 197 34 / 20%);
+}
+
+.site-nav__link:not(.site-nav__link--contact)[aria-current='page']::after {
+  position: absolute;
+  right: 0;
+  bottom: 0.25rem;
+  left: 0;
+  height: 2px;
+  background: var(--color-gold);
+  content: '';
 }
 
 .site-nav__link--contact {
-  min-height: 2.75rem;
-  padding-inline: 1rem;
+  min-height: 2.5rem;
+  padding-inline: 0.85rem;
   border: 1px solid var(--color-blue);
   background: var(--color-navy);
 }
 
-.site-nav__link--contact:hover,
 .site-nav__link--contact[aria-current='page'] {
   border-color: var(--color-gold);
   box-shadow: var(--shadow-blue);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .site-nav__link:hover {
+    color: var(--color-gold);
+  }
+
+  .site-nav__link--contact:hover {
+    border-color: var(--color-gold);
+    box-shadow: var(--shadow-blue);
+  }
 }
 
 .site-header__menu-toggle {
@@ -328,7 +348,7 @@ onUnmounted(() => {
   width: 100%;
   height: 2px;
   background: currentColor;
-  transition: transform 160ms ease, opacity 160ms ease;
+  transition: transform var(--duration-fast) var(--ease-ui), opacity var(--duration-fast) ease;
 }
 
 .site-header__menu-icon.is-open span:first-child {

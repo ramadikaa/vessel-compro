@@ -59,11 +59,10 @@ const componentTag = computed(() => (isLink.value ? 'a' : 'button'))
   text-align: center;
   text-decoration: none;
   transition:
-    background-color 160ms ease,
-    border-color 160ms ease,
-    box-shadow 160ms ease,
-    color 160ms ease,
-    transform 160ms ease;
+    background-color var(--duration-fast) var(--ease-ui),
+    border-color var(--duration-fast) var(--ease-ui),
+    box-shadow var(--duration-fast) var(--ease-ui),
+    color var(--duration-fast) var(--ease-ui);
 }
 
 .base-button--primary {
@@ -72,9 +71,8 @@ const componentTag = computed(() => (isLink.value ? 'a' : 'button'))
   color: var(--color-obsidian);
 }
 
-.base-button--primary:hover:not(.is-disabled) {
-  box-shadow: 0 0 20px rgb(242 197 34 / 20%);
-  transform: translateY(-1px);
+.base-button--primary:active:not(.is-disabled) {
+  opacity: 0.86;
 }
 
 .base-button--secondary {
@@ -83,9 +81,9 @@ const componentTag = computed(() => (isLink.value ? 'a' : 'button'))
   color: var(--color-white);
 }
 
-.base-button--secondary:hover:not(.is-disabled) {
-  border-color: var(--color-gold);
-  box-shadow: var(--shadow-blue);
+.base-button--secondary:active:not(.is-disabled),
+.base-button--tertiary:active:not(.is-disabled) {
+  opacity: 0.82;
 }
 
 .base-button--tertiary {
@@ -94,8 +92,20 @@ const componentTag = computed(() => (isLink.value ? 'a' : 'button'))
   color: var(--color-white);
 }
 
-.base-button--tertiary:hover:not(.is-disabled) {
-  color: var(--color-gold);
+@media (hover: hover) and (pointer: fine) {
+  .base-button--primary:hover:not(.is-disabled) {
+    box-shadow: 0 0 20px rgb(242 197 34 / 20%);
+    transform: translateY(-1px);
+  }
+
+  .base-button--secondary:hover:not(.is-disabled) {
+    border-color: var(--color-gold);
+    box-shadow: var(--shadow-blue);
+  }
+
+  .base-button--tertiary:hover:not(.is-disabled) {
+    color: var(--color-gold);
+  }
 }
 
 .base-button.is-disabled,

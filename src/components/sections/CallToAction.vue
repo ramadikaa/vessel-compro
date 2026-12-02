@@ -53,19 +53,19 @@ defineProps({
 .call-to-action {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(3rem, 7vw, 6rem);
+  padding-block: clamp(2.75rem, 5.5vw, 4.5rem);
   background: var(--color-obsidian);
 }
 
 .call-to-action__panel {
   position: relative;
   display: flex;
-  min-height: 18rem;
+  min-height: 15rem;
   align-items: center;
   justify-content: space-between;
   gap: 3rem;
   overflow: hidden;
-  padding: clamp(2rem, 5vw, 4.5rem);
+  padding: clamp(1.75rem, 4vw, 3.5rem);
   border: 1px solid var(--color-blue-border);
   background:
     radial-gradient(ellipse at 86% 50%, rgb(22 73 184 / 25%), transparent 32rem),
@@ -90,7 +90,7 @@ defineProps({
 .call-to-action__title {
   max-width: 18ch;
   color: var(--color-white);
-  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -100,7 +100,7 @@ defineProps({
 .call-to-action__description {
   max-width: 38rem;
   margin-top: 1rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   line-height: 1.7;
 }
 

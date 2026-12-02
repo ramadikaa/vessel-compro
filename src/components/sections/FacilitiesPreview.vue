@@ -78,7 +78,7 @@ defineProps({
 .facilities-preview {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(4rem, 8vw, 7rem);
+  padding-block: var(--section-padding-block);
   background:
     radial-gradient(ellipse at 86% 16%, rgb(22 73 184 / 13%), transparent 32rem),
     var(--color-navy);
@@ -127,7 +127,7 @@ defineProps({
 }
 
 .facilities-preview__title {
-  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -137,7 +137,7 @@ defineProps({
 .facilities-preview__description {
   max-width: 38rem;
   margin-top: 1rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   line-height: 1.7;
 }
 
@@ -155,13 +155,18 @@ defineProps({
   overflow: hidden;
   border: 1px solid var(--color-blue-border);
   background: linear-gradient(155deg, rgb(8 10 16 / 64%), rgb(7 22 56 / 82%));
-  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  transition:
+    border-color var(--duration-fast) var(--ease-ui),
+    box-shadow var(--duration-fast) var(--ease-ui),
+    transform var(--duration-fast) var(--ease-ui);
 }
 
-.facility-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--color-blue);
-  box-shadow: var(--shadow-blue);
+@media (hover: hover) and (pointer: fine) {
+  .facility-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-blue);
+    box-shadow: var(--shadow-blue);
+  }
 }
 
 .facility-card__media {
@@ -186,7 +191,7 @@ defineProps({
   display: grid;
   min-height: 12rem;
   place-items: center;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -205,21 +210,21 @@ defineProps({
 
 .facility-card__description {
   margin-top: 0.6rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.9rem;
   line-height: 1.6;
 }
 
 .facilities-preview__empty {
   display: grid;
-  min-height: 13rem;
+  min-height: 11rem;
   align-content: center;
   justify-items: center;
   gap: 1rem;
   padding: 2rem;
   border: 1px dashed var(--color-blue);
   background: rgb(8 10 16 / 38%);
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   text-align: center;
 }
 
@@ -232,7 +237,7 @@ defineProps({
 
 @media (max-width: 52rem) {
   .facilities-preview {
-    padding-block: 4rem;
+    padding-block: 3.25rem;
   }
 
   .facilities-preview__header {

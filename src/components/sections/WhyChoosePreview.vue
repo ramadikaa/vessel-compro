@@ -62,7 +62,7 @@ defineProps({
 .why-choose {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(4rem, 8vw, 7rem);
+  padding-block: var(--section-padding-block);
   background:
     radial-gradient(ellipse at 50% 0%, rgb(22 73 184 / 14%), transparent 36rem),
     var(--color-obsidian);
@@ -95,7 +95,7 @@ defineProps({
 }
 
 .why-choose__title {
-  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -105,7 +105,7 @@ defineProps({
 .why-choose__description {
   max-width: 38rem;
   margin: 1rem auto 0;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   line-height: 1.7;
 }
 
@@ -120,17 +120,22 @@ defineProps({
 
 .why-choose__card {
   position: relative;
-  min-height: 12rem;
+  min-height: 10.5rem;
   padding: 1.5rem;
   border: 1px solid var(--color-blue-border);
   background: linear-gradient(145deg, rgb(7 22 56 / 82%), rgb(8 10 16 / 88%));
-  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  transition:
+    border-color var(--duration-fast) var(--ease-ui),
+    box-shadow var(--duration-fast) var(--ease-ui),
+    transform var(--duration-fast) var(--ease-ui);
 }
 
-.why-choose__card:hover {
-  transform: translateY(-3px);
-  border-color: var(--color-blue);
-  box-shadow: var(--shadow-blue);
+@media (hover: hover) and (pointer: fine) {
+  .why-choose__card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-blue);
+    box-shadow: var(--shadow-blue);
+  }
 }
 
 .why-choose__number {
@@ -150,21 +155,21 @@ defineProps({
 
 .why-choose__card-description {
   margin-top: 0.65rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.9rem;
   line-height: 1.65;
 }
 
 .why-choose__pending {
   display: grid;
-  min-height: 12rem;
+  min-height: 11rem;
   align-content: center;
   justify-items: center;
   gap: 1rem;
   padding: 2rem;
   border: 1px dashed var(--color-blue);
   background: rgb(7 22 56 / 38%);
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   text-align: center;
 }
 
@@ -183,7 +188,7 @@ defineProps({
 
 @media (max-width: 52rem) {
   .why-choose {
-    padding-block: 4rem;
+    padding-block: 3.25rem;
   }
 
   .why-choose__heading {

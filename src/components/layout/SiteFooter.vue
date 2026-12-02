@@ -1,4 +1,5 @@
 <script setup>
+import { RouterLink } from 'vue-router'
 import vesselLogo from '../../assets/logo-vessel.webp'
 import { mainNavigation } from '../../data/navigation.js'
 
@@ -20,19 +21,22 @@ defineProps({
 
 <template>
   <footer class="site-footer">
-    <div class="container site-footer__inner">
+    <div
+      class="container site-footer__inner"
+      :class="{ 'site-footer__inner--with-contact': $slots.contact }"
+    >
       <div class="site-footer__brand-column">
-        <a class="site-footer__brand" :href="homeHref">
+        <RouterLink class="site-footer__brand" :to="homeHref">
           <img class="site-footer__brand-logo" :src="logoSrc" alt="" />
           <span>{{ brandName }}</span>
-        </a>
+        </RouterLink>
         <slot name="description"></slot>
       </div>
 
       <nav class="site-footer__navigation" aria-label="Footer navigation">
         <ul>
           <li v-for="item in mainNavigation" :key="item.href">
-            <a :href="item.href">{{ item.label }}</a>
+            <RouterLink :to="item.href">{{ item.label }}</RouterLink>
           </li>
         </ul>
       </nav>
@@ -60,9 +64,13 @@ defineProps({
 
 .site-footer__inner {
   display: grid;
-  grid-template-columns: minmax(12rem, 1.2fr) minmax(12rem, 1fr) minmax(12rem, 1fr);
-  gap: 2.5rem;
-  padding-block: 3rem;
+  grid-template-columns: minmax(0, 1.2fr) minmax(12rem, 1fr);
+  gap: 2rem;
+  padding-block: 2.5rem;
+}
+
+.site-footer__inner--with-contact {
+  grid-template-columns: minmax(0, 1.2fr) minmax(12rem, 1fr) minmax(12rem, 1fr);
 }
 
 .site-footer__brand {
@@ -95,18 +103,20 @@ defineProps({
 }
 
 .site-footer__navigation a {
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.9rem;
   text-decoration: none;
-  transition: color 160ms ease;
+  transition: color var(--duration-fast) var(--ease-ui);
 }
 
-.site-footer__navigation a:hover {
-  color: var(--color-gold);
+@media (hover: hover) and (pointer: fine) {
+  .site-footer__navigation a:hover {
+    color: var(--color-gold);
+  }
 }
 
 .site-footer__contact {
-  color: var(--color-steel);
+  color: var(--color-text-muted);
 }
 
 .site-footer__bottom {
@@ -115,7 +125,7 @@ defineProps({
   align-items: center;
   justify-content: space-between;
   border-top: 1px solid rgb(104 116 138 / 30%);
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.8rem;
 }
 

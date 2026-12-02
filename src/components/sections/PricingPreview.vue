@@ -71,7 +71,7 @@ defineProps({
 .pricing-preview {
   position: relative;
   overflow: hidden;
-  padding-block: clamp(4rem, 8vw, 7rem);
+  padding-block: var(--section-padding-block);
   background:
     radial-gradient(ellipse at 82% 10%, rgb(22 73 184 / 14%), transparent 34rem),
     var(--color-obsidian);
@@ -120,7 +120,7 @@ defineProps({
 }
 
 .pricing-preview__title {
-  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
   font-weight: 700;
   letter-spacing: -0.035em;
   line-height: 1.08;
@@ -130,7 +130,7 @@ defineProps({
 .pricing-preview__description {
   max-width: 38rem;
   margin-top: 1rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   line-height: 1.7;
 }
 
@@ -146,17 +146,22 @@ defineProps({
 .pricing-card {
   position: relative;
   min-width: 0;
-  min-height: 14rem;
+  min-height: 12.5rem;
   padding: 1.5rem;
   border: 1px solid var(--color-blue-border);
   background: linear-gradient(155deg, rgb(7 22 56 / 82%), rgb(8 10 16 / 92%));
-  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  transition:
+    border-color var(--duration-fast) var(--ease-ui),
+    box-shadow var(--duration-fast) var(--ease-ui),
+    transform var(--duration-fast) var(--ease-ui);
 }
 
-.pricing-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--color-blue);
-  box-shadow: var(--shadow-blue);
+@media (hover: hover) and (pointer: fine) {
+  .pricing-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-blue);
+    box-shadow: var(--shadow-blue);
+  }
 }
 
 .pricing-card--featured {
@@ -185,7 +190,7 @@ defineProps({
 }
 
 .pricing-card__unit {
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-family: var(--font-body);
   font-size: 0.85rem;
   font-weight: 500;
@@ -193,14 +198,14 @@ defineProps({
 
 .pricing-card__pending {
   margin-top: 1.5rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.9rem;
 }
 
 .pricing-card__description,
 .pricing-card__terms {
   margin-top: 1rem;
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   font-size: 0.9rem;
   line-height: 1.6;
 }
@@ -213,14 +218,14 @@ defineProps({
 
 .pricing-preview__empty {
   display: grid;
-  min-height: 13rem;
+  min-height: 11rem;
   align-content: center;
   justify-items: center;
   gap: 1rem;
   padding: 2rem;
   border: 1px dashed var(--color-blue);
   background: rgb(7 22 56 / 38%);
-  color: var(--color-steel);
+  color: var(--color-text-muted);
   text-align: center;
 }
 
@@ -233,7 +238,7 @@ defineProps({
 
 @media (max-width: 52rem) {
   .pricing-preview {
-    padding-block: 4rem;
+    padding-block: 3.25rem;
   }
 
   .pricing-preview__header {
